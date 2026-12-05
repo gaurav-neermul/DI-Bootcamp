@@ -46,7 +46,7 @@ print(", ".join(unique_manufacturers))
 
 print("Number of companies without duplicates:", len(unique_manufacturers))
 
-manufacturers_ascending = sorted(manufacturers)
+manufacturers_ascending = sorted(manufactures)
 
 reversed_names = []
 
