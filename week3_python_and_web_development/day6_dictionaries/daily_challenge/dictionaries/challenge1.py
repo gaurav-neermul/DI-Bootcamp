@@ -37,7 +37,7 @@ word = input("Enter a word")
 letter_index = {}
 for index,letter in enumerate(word):
     if  letter in letter_index:
-        letter_index[index].append(index)
+        letter_index[letter].append(index)
     else:
         letter_index[letter] = index
 print(letter_index)
