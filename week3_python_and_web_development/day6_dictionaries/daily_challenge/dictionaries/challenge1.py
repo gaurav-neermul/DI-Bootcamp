@@ -33,11 +33,16 @@
 # For the input “froggy”, the output should be: {"f": [0], "r": [1], "o": [2], "g": [3, 4], "y": [5]}.
 # For the input “grapes”, the output should be: {"g": [0], "r": [1], "a": [2], "p": [3], "e": [4], "s": [5]}.
 
-word = input("Enter a word")
+word = input("Enter a word: ")
+
 letter_index = {}
-for index,letter in enumerate(word):
-    if  letter in letter_index:
+
+for index, letter in enumerate(word):
+
+    if letter in letter_index:
         letter_index[letter].append(index)
+
     else:
-        letter_index[letter] = index
+        letter_index[letter] = [index]
+
 print(letter_index)
