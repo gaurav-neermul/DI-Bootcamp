@@ -5,3 +5,13 @@
 # For example “Reykjavik is in Iceland”
 # Give the country parameter a default value.
 # Call your function.
+
+def describe_city(city,country="Iceland"):
+    if country == "Iceland":    
+        print(f"{city} is in {country}")
+    else:
+        print(f"{city} is in {country}")
+        
+describe_city("Reykjavik","Iceland")
+describe_city("Reykjavik")
+describe_city("Port Louis", "Mauritius")
