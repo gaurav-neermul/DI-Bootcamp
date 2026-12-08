@@ -10,3 +10,10 @@
 # Make a shirt of any size with a different message.
 
 # Bonus: Call the function make_shirt() using keyword arguments.
+
+def make_shirt(size,message):
+    print(f"The size of the shirt is {size} and the text is {message}")
+    
+size_input = int(input("Enter shirt size: "))
+text = input("Enter message to be printed on the shirt: ")
+make_shirt(size_input,text)
